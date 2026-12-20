@@ -3,7 +3,7 @@ Prana hat sein erstes Jahr überstanden!
 
 # Bestell, was du willst. Alles hier ist glutenfrei und vegan.
 
-Ein kleines Café in der Pasteurstraße in Prenzlauer Berg. Brunch und Lunch koche ich selbst, mit pflanzlichen Bio-Zutaten, und nichts auf der Karte enthält Gluten. Auch mit Zöliakie kannst du hier essen, ohne zweimal nachzufragen.
+Ein kleines Café in der Pasteurstraße in Prenzlauer Berg. Alles koche ich selbst, mit pflanzlichen Bio-Zutaten, und nichts auf der Karte enthält Gluten noch Industriezucker. Auch mit Zöliakie kannst du hier essen, ohne zweimal nachzufragen.
 
 ![Der vordere Raum im Café Prana mit mintgrünen Stühlen und einem gemalten Baum an der Wand](/images/menu-pics/1000003798.webp)
 ::
@@ -16,19 +16,19 @@ Ich finde, Essen soll schmecken und guttun. Diese vier Dinge bleiben gleich, ega
   :::feature{icon="i-lucide-wheat-off"}
   ### 100 % glutenfrei
 
-  Alles auf der Karte, ohne Ausnahme. Das passt auch bei Zöliakie oder einer Unverträglichkeit, und du musst kein einziges Etikett lesen.
+  Alles auf der Karte, ohne Ausnahme.
   :::
 
   :::feature{icon="i-lucide-sprout"}
   ### Pflanzlich und bio
 
-  Keine tierischen Produkte. Ich kaufe Bio-Zutaten ein und hole sie, wann immer es geht, aus der Region.
+  Ich setze mich bewusst für pflanzliche Ernährung ein und kaufe Bio-Zutaten v.a. aus der Region.
   :::
 
   :::feature{icon="i-lucide-cooking-pot"}
   ### Hier gemacht, von mir
 
-  Lunch, Brunch, die Chai-Gewürzmischung, die Cashew-Mylk in deinem Latte. Das mache ich alles selbst in der offenen Küche, du kannst dabei zusehen.
+  Lunch, Brunch, die Chai-Gewürzmischung, die Cashew-Mylk in deinem Latte. Das mache ich alles selbst in der offenen Küche.
   :::
 
   :::feature{icon="i-lucide-armchair"}
@@ -81,17 +81,17 @@ Die gibt es jeden Tag.
 
 ## Meine Geschichte
 
-Gegründet von einer Yogini, Ernährungsberaterin, Foodie, Naturliebhaberin, Fitnesstrainerin, Gesundheitsköchin und Barista (...du verstehst die Richtung...), bringt Café Prana ganzheitliche Gesundheit und Energie unter ein Dach. Es ist eine One-Woman-Show, die Gastfreundlichkeit mit einem hochwertigen, bewussten Angebot verbindet.
+Gegründet von einer Yogini, Ernährungsberaterin, Foodie, Naturliebhaberin, Fitnesstrainerin, Gesundheitsköchin (...du verstehst die Richtung...), bringt Café Prana ganzheitliche Gesundheit und Energie unter ein Dach. Es ist eine One-Woman-Show, die Gastfreundlichkeit mit einem hochwertigen, bewussten Angebot verbindet.
 
-Regionales und saisonales Gemüse treffen auf nährende Pseudogetreide und natürliche Superfoods. Ob Specialty Coffee zum Mitnehmen oder ein gemütlicher Brunch auf der Hinterbank: Hier erwartet dich ein offener, sicherer Ort.
+Regionales und saisonales Gemüse treffen auf nährende Pseudogetreide und natürliche Superfoods. Ob Wildkaffee zum Mitnehmen oder ein gemütlicher Brunch auf der Hinterbank: Hier erwartet dich ein offener, sicherer Ort.
 
-Langfristig möchte Prana noch nachhaltiger werden und Community, Bewusstsein und Respekt weiter stärken.
+Langfristig möchte Prana noch nachhaltiger werden und Community, Bewusstsein und Wertschätzung weiter stärken.
 ::
 
 ::events-intro
-## Zusammen an einem langen Tisch
+## Zusammen am Community Tisch
 
-An manchen Tagen ist Prana ein einziger langer Tisch. Ich koche, du sitzt neben Menschen, die du vielleicht noch nicht kennst, und niemand hat es eilig.
+An manchen Tagen bauen wir im Prana einen einzigen langen Tisch. Ich koche, du sitzt neben tollen Menschen, die du vielleicht noch nicht kennst, und niemand hat es eilig.
 
 ### Community-Essen
 
