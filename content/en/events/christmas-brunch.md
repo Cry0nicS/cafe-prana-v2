@@ -1,14 +1,14 @@
 ---
 title: Christmas Brunch
-description: Let's gather and celebrate the joy of being together around nourishing soulfood.
 date: 2026-12-26
-time: 11am-2pm
+description: Let's gather and celebrate the joy of being together around nourishing soulfood.
 image:
   src: /images/home/gallery/gallery-3.webp
   alt: carrot facon
 paid: true
-price: 16
+price: 28
 reservation: required
+time: 11am-2pm
 ---
 
 # Christmas Brunch
