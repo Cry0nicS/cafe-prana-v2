@@ -3,7 +3,7 @@ title: Weihnachts-Brunch-Buffet
 date: 2025-12-25
 description: Genieße den ersten Weihnachtstag mit meinem festlichen Weihnachts-Brunch-Buffet im Cafe Prana. Ein entspannter später Vormittag mit nährenden Gerichten, warmen Getränken und gemütlicher Feiertagsstimmung.
 image:
-  src: /images/home/gallery/gallery-1.webp
+  src: /images/home/gallery/gallery-3.webp
   alt: Canapés
 paid: true
 price: 25
