@@ -1,14 +1,14 @@
 ---
-title: "Winter Celebration Dinner"
-description: "Feiere mit mir das neue Jahr beim Winter Celebration Dinner. Pranas jährliches Fünf-Gänge-Dinner verbindet saisonale Highlights und geliebte Klassiker an einem besonderen Abend."
+title: Winter Celebration Dinner
 date: 2026-01-05
-time: "18:30"
+description: Feiere mit mir das neue Jahr beim Winter Celebration Dinner. Pranas jährliches Fünf-Gänge-Dinner verbindet saisonale Highlights und geliebte Klassiker an einem besonderen Abend.
 image:
-  src: /images/events/posts/winter-celebration-dinner-hero.webp
-  alt: "Winterlicher Dinner-Tisch im Cafe Prana"
+  src: /images/home/gallery/gallery-5.webp
+  alt: Winterlicher Dinner-Tisch im Cafe Prana
 paid: true
 price: 45
 reservation: required
+time: 18:30
 ---
 
 Ein Fünf-Gänge-Prana-Best-of-Dinner, inspiriert von winterlichen Aromen und saisonalen Zutaten, gedacht als langsames und intimes Dinner-Erlebnis.
